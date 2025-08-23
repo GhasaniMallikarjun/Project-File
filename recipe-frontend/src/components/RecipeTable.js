@@ -101,7 +101,7 @@ const RecipeTable = () => {
         </TableContainer>
       )}
 
-      {/* Pagination Controls */}
+      
       <div style={{ marginTop: 10 }}>
         <Button onClick={() => setPage(page - 1)} disabled={page <= 1}>Prev</Button>
         <span> Page {page} </span>
